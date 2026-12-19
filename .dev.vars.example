@@ -1,0 +1,22 @@
+# Copy this file to .dev.vars for local development (never commit .dev.vars!)
+# Production secrets must be set via: npx wrangler secret put <NAME>
+
+# Required: Password to unlock the Web UI (use a strong password)
+INBOX_PASSWORD=change-me-strong-password
+
+# Required: Random 32+ byte secret for signing HttpOnly session cookies
+SESSION_SECRET=replace-with-random-64-hex-characters
+
+# Optional: Static Bearer API key for automation (/api/* with Authorization: Bearer <API_KEY>)
+API_KEY=replace-with-random-api-key
+
+# Optional: Telegram Bot notifications
+TELEGRAM_BOT_TOKEN=
+TELEGRAM_CHAT_ID=
+
+# Optional: Discord Webhook URL
+DISCORD_WEBHOOK_URL=
+
+# Optional: Generic JSON Webhook URL + optional HMAC signing secret
+WEBHOOK_URL=
+WEBHOOK_SECRET=

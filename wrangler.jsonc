@@ -1,0 +1,37 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "domain-inbox",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-15",
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    }
+  },
+  "vars": {
+    "MAIL_DOMAIN": "example.com",
+    "APP_TITLE": "Domain Inbox",
+    "RETENTION_DAYS": "30",
+    "LOCKOUT_MAX_ATTEMPTS": "5",
+    "LOCKOUT_MINUTES": "15"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "domain-inbox-db",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "send_email": [
+    {
+      "name": "EMAIL"
+    }
+  ],
+  "triggers": {
+    "crons": ["0 3 * * *"]
+  }
+}
