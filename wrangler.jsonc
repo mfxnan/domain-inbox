@@ -12,8 +12,8 @@
     }
   },
   "vars": {
-    "MAIL_DOMAIN": "example.com",
-    "APP_TITLE": "Domain Inbox",
+    "MAIL_DOMAIN": "repostium.web.id",
+    "APP_TITLE": "Repostium Inbox",
     "RETENTION_DAYS": "30",
     "LOCKOUT_MAX_ATTEMPTS": "5",
     "LOCKOUT_MINUTES": "15"
@@ -22,7 +22,7 @@
     {
       "binding": "DB",
       "database_name": "domain-inbox-db",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "90c86f9f-8d54-4490-a839-633c6fb299d2",
       "migrations_dir": "migrations"
     }
   ],
